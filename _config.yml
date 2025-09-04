@@ -1,0 +1,36 @@
+title: Aikiwerk - Aikido Training Community
+email: training@aikiwerk.de
+description: >-
+  Non-profit Aikido training community in Berlin-Steglitz.
+  Open training sessions focusing on Aiki-principles and enjoyment of practice.
+baseurl: ""
+url: "https://aikiwerk.de"
+
+markdown: kramdown
+highlighter: rouge
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+
+# Multilingual settings
+languages: ["de", "en"]
+default_lang: "de"
+
+# Site data
+location:
+  street: "Rheinstraße 45"
+  city: "Berlin-Steglitz"
+  
+training:
+  days: ["Dienstag", "Donnerstag"]
+  time: "19:00-21:00"
